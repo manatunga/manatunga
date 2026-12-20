@@ -82,7 +82,6 @@ GPU Computing · Compiler Backends · Heterogeneous Architectures · Parallel Co
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;&nbsp;&nbsp;
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)&nbsp;&nbsp;&nbsp;
 ![GNU Make](https://img.shields.io/badge/GNU%20Make-427819?style=for-the-badge&logo=gnu&logoColor=white)&nbsp;&nbsp;&nbsp;
-[CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)&nbsp;&nbsp;&nbsp;
 ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)&nbsp;&nbsp;&nbsp;
 
 **Data Science & Machine Learning**
