@@ -14,7 +14,7 @@ My current engineering focus is on computer architecture, RISC-V, digital hardwa
 - **Currently building:** [NORAlite](https://github.com/manatunga/riscv-stack) — a ground-up RV32I computer system, from primitive logic gates and synthesizable Verilog hardware to a custom C++20 assembler.
 - **Exploring:** [Eloque](https://github.com/manatunga/eloque) — a statically typed general-purpose programming language and its compiler infrastructure.
 - **Exploring:** [Outrunner](https://github.com/manatunga/outrunner) — a vendor-independent GPU computing compiler and runtime.
-- **Interested in:** Computer architecture, RTL/FPGA design, processor microarchitecture, compiler engineering, operating systems, and accelerated computing.
+- **Interested in:** Computer architecture, language design, processor microarchitecture, compiler engineering, operating systems, and accelerated computing.
 - **Open to:** Collaborating on computer architecture, hardware design, compiler/toolchain engineering, and low-level systems projects.
 
 ---
