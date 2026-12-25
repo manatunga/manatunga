@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'm Janitha Manatunga
 ==========================================================================================================================================
 
-**Computer Architecture · RTL Design · Systems & Compiler Engineering**
+**Computer Architecture · Language Design · Systems & Compiler Engineering**
 
 I'm an independent developer interested in understanding and building computing systems across the hardware/software boundary — from digital logic and processor architectures to compilers, toolchains, and execution runtimes.
 
